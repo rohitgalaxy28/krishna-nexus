@@ -91,12 +91,7 @@ export default function Home() {
               <div className="absolute inset-0 flex items-center justify-center">
                 <div className="text-center">
                   <Cloud size={80} className="text-accent mb-4 mx-auto" />
-                  <img
-                    src="/cloud-img.png"
-                    alt="Cloud Solutions"
-                    className="rounded-lg shadow-lg mb-4"
-                  />
-                  {/* <p className="text-muted-foreground">Powerful Cloud Solutions</p> */}
+                  <p className="text-muted-foreground">Powerful Cloud Solutions</p>
                 </div>
               </div>
             </div>
